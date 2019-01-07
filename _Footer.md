@@ -13,10 +13,21 @@
 2. Operation cards ( which resembles the actions what political ideology in question usually uses to get more power and/or stay in power) AND
 3. Faction´s own victory cards (which resembles the ways that ideology has risen to power in history)
 
-### * When the game starts, each player secretly chooses a victory card from their faction´s victory card pile. Each party has three ways. When the conditions in the card arise, the card is revealed to each player. Each card has conditions that must be maintained for some time. If the conditions are met and maintained, that player wins the game. Otherwise, they choose a new victory card from the pile (secretly of course) and the game continues
-### * There are two kinds of boards in the game : One shared board where the parliament is and each faction has their own for four representatives.
+### * When the game starts, each player secretly chooses a victory card
+* Each player chooses a victory card from their faction´s own victory card pile.
+* Each party has three cards.
+* When the conditions in the card arise, the card is revealed to each player. Each card has conditions that must be maintained for some time.
+* If the conditions are met and maintained, that player wins the game. Otherwise, they choose a new victory card from the pile (secretly of course) and the game continues
+### * There are two kinds of boards in the game : 
+* One shared board where is the parliament, global events deck and scores of each player.
+* one for each faction for four representatives and operations deck.
+
+
+### * Things to do before the start of the game : 
+1. Each player shuffles their operations deck and draws five cards
+
 ### * Turns are played with the following way : 
-1. game starts with a shared turn by drawing a card from global event deck and putting it into action in a shared board.
+1. The starting player draws a card from global event deck and puts it into current global event place in a shared board.
 2. After that, each player may choose to do operations by placing them face down on their own board. On top of the operation, they must also choose which representative to use in the operation.
-3. Individual turns start with the player who drew the last global event. He/she reveals all the operation and representative cards he/she is going to use this turn and they start to unravel from the left.
+3. First player reveals all the operation and representative cards he/she is going to use this turn and they start to unravel from the left. At the end of his/her turn, he/she draws three operations cards and puts the used operations in the operations discard pile. If there are no more cards in his/her operations deck, they shuffle the discard pile, put it into operations deck place in their own board and draw the remaining operation cards.
 4. Turns continue the same way for every other player, turns going clockwise. When the last player has played his turn, the player on the right from the player who drew the last global event draws a new one and the phases start again from 1.
