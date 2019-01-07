@@ -1,5 +1,5 @@
 # The idea in a nutshell 
-###  * The game is for vie players and five players only. Only one can win the game but every player will be in the game until the end.
+###  * The game is for five players and five players only. Only one can win the game but every player will stay in the game until the end.
 ### * At the start of the game, each player picks a faction. These factions are the five ideologies in the game which consists roughly as follows ::
 
 1. The Divine path : religious political parties, countries with fundamental religion base. Also greatly influenced by the workings of many cults.
@@ -9,25 +9,39 @@
 5. ....The Brotherhood : Oligarks ( where the few control all the power), fascists (neo-nazis are a great example) and every other kind of ideology where people are not equal. Other examples are nobles, kingdoms and other heriditary power structures.
 
 ### * The game is played with three things that are different for every faction : 
-1. Faction´s own representatives (which also mimics the different ideologies in the game)
-2. Operation cards ( which resembles the actions what political ideology in question usually uses to get more power and/or stay in power) AND
-3. Faction´s own victory cards (which resembles the ways that ideology has risen to power in history)
+1. Faction´s own representatives (which also mimics the different ideologies in the game). There are 6 representatives for each faction.
+2. Operation cards ( which resembles the actions what political ideology in question usually uses to get more power and/or stay in power). There are 30 different operation cards per faction AND
+3. Faction´s own victory cards (which resembles the ways that ideology has risen to power in history). There are 3 victory cards per faction
 
 ### * When the game starts, each player secretly chooses a victory card
 * Each player chooses a victory card from their faction´s own victory card pile.
 * Each party has three cards.
 * When the conditions in the card arise, the card is revealed to each player. Each card has conditions that must be maintained for some time.
-* If the conditions are met and maintained, that player wins the game. Otherwise, they choose a new victory card from the pile (secretly of course) and the game continues
+* If the conditions are met and maintained, that player wins the game. Otherwise, they choose a new victory card from the pile (secretly of course but not the same one they just used) and the game continues
 ### * There are two kinds of boards in the game : 
 * One shared board where is the parliament, global events deck and scores of each player.
 * one for each faction for four representatives and operations deck.
 
+### * There are five resources in the game : 
+1. Media coverage ( pretty self-explanatory). Media coverage can be good or bad, depending on what you plan to do
+2. Finances (which means the amount of money your faction has). Finance is gained by some operations but also by having minister seats
+3. Fanaticism ( which resembles the zeal of your faction´s sponsors and supporters). Fanaticism is mainly gained via operations.
+4. PO or Public Opinion (which is also pretty self-explanatory). Public Opinion´s main attribute is that it´s your ticket to get minister seats but also many operations need public opinion.
+
+### * Each representative has four attributes :  
+1. Cunning. Cunning is your representative´s intellectual abilities.
+2. Charisma. This is your representative´s way of influencing other people.
+3. Loyalty.
+4. Integrity
 
 ### * Things to do before the start of the game : 
 1. Each player shuffles their operations deck and draws five cards
+2. Factions do not start with the same resources and minister places. The game is set by rules.
 
 ### * Turns are played with the following way : 
 1. The starting player draws a card from global event deck and puts it into current global event place in a shared board.
 2. After that, each player may choose to do operations by placing them face down on their own board. On top of the operation, they must also choose which representative to use in the operation.
 3. First player reveals all the operation and representative cards he/she is going to use this turn and they start to unravel from the left. At the end of his/her turn, he/she draws three operations cards and puts the used operations in the operations discard pile. If there are no more cards in his/her operations deck, they shuffle the discard pile, put it into operations deck place in their own board and draw the remaining operation cards.
 4. Turns continue the same way for every other player, turns going clockwise. When the last player has played his turn, the player on the right from the player who drew the last global event draws a new one and the phases start again from 1.
+
+### Other rules that are good to know
