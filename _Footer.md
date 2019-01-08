@@ -31,8 +31,8 @@
 ### * Each representative has four attributes :  
 1. Cunning. Cunning is your representative´s intellectual abilities.
 2. Charisma. This is your representative´s way of influencing other people.
-3. Loyalty.
-4. Integrity
+3. Loyalty. Loyalty roughly means how loyal the representative is to your own faction. Representatives with low loyalty are easy to make sympathetic to other player´s causes.
+4. Integrity. Integrity generally means your representatives how honest the public and others think your representative. Integrity is usually helpful when representative is a target in smearing campaign or when you are going to employ questionable tactics which could change public opinion against you.
 
 ### * Things to do before the start of the game : 
 1. Each player shuffles their operations deck and draws five cards
@@ -41,7 +41,10 @@
 ### * Turns are played with the following way : 
 1. The starting player draws a card from global event deck and puts it into current global event place in a shared board.
 2. After that, each player may choose to do operations by placing them face down on their own board. On top of the operation, they must also choose which representative to use in the operation.
-3. First player reveals all the operation and representative cards he/she is going to use this turn and they start to unravel from the left. At the end of his/her turn, he/she draws three operations cards and puts the used operations in the operations discard pile. If there are no more cards in his/her operations deck, they shuffle the discard pile, put it into operations deck place in their own board and draw the remaining operation cards.
+3. First player reveals all the operation and representative cards he/she is going to use this turn and they start to unravel from the left. At the end of his/her turn, he/she draws operations cards(according to the additional rules below) and puts the used operations in the operations discard pile. If there are no more cards in his/her operations deck, they shuffle the discard pile, put it into operations deck place in their own board and draw the remaining operation cards.
 4. Turns continue the same way for every other player, turns going clockwise. When the last player has played his turn, the player on the right from the player who drew the last global event draws a new one and the phases start again from 1.
 
 ### Other rules that are good to know
+* Drawing new operations. At the end of your turn, you can draw up to two operations cards from your deck. The rules are as follows : normal hand size is 5 cards so if you have less, you can draw maximum of two cards per turn. Exception is if you did not use any operations, then you can draw 2 cards regardless the amount you have in your hand.
+* Some operations may need more than one representative. If so, you choose which to use and if possible, you should try to hide the fact you are using a operation with two representatives(because there aren´t many).
+* as long as it is not your turn, you can change the targets of your targeted operations cards. This is your only space to have choices AFTER choosing which operations to run.
