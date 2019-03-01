@@ -48,3 +48,10 @@
 * Drawing new operations. At the end of your turn, you can draw up to two operations cards from your deck. The rules are as follows : normal hand size is 5 cards so if you have less, you can draw maximum of two cards per turn. Exception is if you did not use any operations, then you can draw 2 cards regardless the amount you have in your hand.
 * Some operations may need more than one representative. If so, you choose which to use and if possible, you should try to hide the fact you are using a operation with two representatives(because there aren´t many).
 * as long as it is not your turn, you can change the targets of your targeted operations cards. This is your only space to have choices AFTER choosing which operations to run.
+
+### Minister seats bring you resources the following way 
+* For the seat of minister of Labor, you may draw an additional operations card at the start of the turn. If you do, discard one in your hand.
+* For the minister of education, you may add +1 or -1 to any player´s media coverage.
+* For the minister of finance, +1 to your finance or -1 any other player´s finances.
+* For the minister of defense, you may add protection from target player´s operation that would target, NAMELY, you or your representative( Targeting ministers does not apply ).
+* For the prime minister, for every other turn, add +1 to public opinion OR -1 to other player´s PO
